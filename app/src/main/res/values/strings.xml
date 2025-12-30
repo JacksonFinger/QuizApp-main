@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">QuizApp</string>
+    <string name="image_contentDescription">image</string>
+    <string name="let_s_get_started_text">Let\'s Get started!</string>
+    <string name="intro_text_description">Start creating study sets for upcoming exams and quizzes.</string>
+    <string name="sign_in">SIGN IN</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="sign_up_description_text">Enter your name, email id and password, to register an account with us.</string>
+    <string name="name">Name</string>
+    <string name="password">Password</string>
+    <string name="email">Email</string>
+    <string name="sign_in_description_text">Enter your email and a password in order to register an account with us.</string>
+    <string name="please_wait">Please wait...</string>
+    <string name="please_click_back_again_to_exit">Please click back again to exit...</string>
+    <string name="nav_my_profile">My Profile</string>
+    <string name="nav_sign_out">Sign Out</string>
+    <string name="add_set">Add New Study Set</string>
+    <string name="set_title"><u>Set Title:</u></string>
+    <string name="description"><u>Description:</u></string>
+    <string name="due_date"><u>Due Date:</u></string>
+    <string name="set_due_date">Set due date</string>
+    <string name="save_study_set">SAVE STUDY SET</string>
+    <string name="create">Create</string>
+    <string name="not_set">Not set</string>
+    <string name="enter_question">Enter question</string>
+    <string name="enter_answer">Enter answer</string>
+</resources>

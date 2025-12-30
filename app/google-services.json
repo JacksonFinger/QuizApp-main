@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "8250540736",
+    "project_id": "quizapp-aede2",
+    "storage_bucket": "quizapp-aede2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:8250540736:android:14677b08db4d9c807ca325",
+        "android_client_info": {
+          "package_name": "eu.tutorials.quizapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyE-KxTMuzz9guJXmxchJfQArCcTYM2do"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
